@@ -343,6 +343,7 @@ button:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
 #app.land .pad { flex-direction: column; align-items: center; gap: 10px; margin: 0; width: calc(var(--g) - max(8px, env(safe-area-inset-right, 0px)) - 8px); }
 /* 넓은 PC 화면: 판을 화면 높이에 꽉 채우고 조작 안내는 왼쪽 여백, 버튼은 오른쪽 여백에 세로로 */
 #app.side .legend { max-width: calc(var(--g) - 20px); background: none; padding: 0; line-height: 1.35; } #app.side .legend span { display: block; margin-top: 7px; } #app.side .legend i { display: none; } #app.side .legend b { display: block; }
+#app.side .bottom { position: absolute; left: 16px; right: 16px; bottom: 14px; } #app.side .startpill { margin-bottom: 0; font-size: 18px; padding: 5px 20px; } #app.side .coach { order: -1; margin: 0; font-size: 16px; padding: 5px 14px; } #app.side .mid:has(.coach:not([hidden])) .hint { display: none; }
 #app.side .pad { flex-direction: column; align-items: flex-end; } #app.side .pbtn, #app.side .pbtn.dash { width: calc(var(--g) - 24px); }
 #app.land .pbtn { width: 62px; height: 62px; } #app.land .pbtn b { font-size: 14px; } #app.land .pbtn .n { top: 6px; right: 9px; }
 #app.land .pbtn.dash { width: min(96px, calc(var(--g) - 24px)); height: min(96px, calc(var(--g) - 24px)); } #app.land .pbtn.dash b { font-size: 18px; }
